@@ -1,0 +1,21 @@
+# Settings of the PECS atlas. Read by tools/build_atlas.py.
+id: pecs
+short: "PECS"
+name: "International Workshop on Performance and Energy Efficiency in Concurrent and Distributed Systems"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/PECS_atlas
+site: https://zebozebo702.github.io/PECS_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at PECS, the International Workshop on Performance and Energy Efficiency in Concurrent and Distributed Systems:
+  a workshop on making parallel and distributed programs fast and, at the same time, saving energy. It began in 2021 with ICPE (also 2022, both online), met with Euro-Par in 2023, with HPDC in 2024 (Pisa), and again with Euro-Par in 2025 and 2026. Its first name (2021) was Workshop on Performance and Energy-efficiency of Concurrent Systems.
+  It always met together with a bigger conference, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the session chairs of some years.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

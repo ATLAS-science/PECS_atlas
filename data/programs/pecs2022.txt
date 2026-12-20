@@ -1,0 +1,8 @@
+# PECS 2022 (2nd PECS), held with ICPE 2022
+# source: https://pecs-workshop.github.io/2022/program/; dblp (conf/wosp) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+@session Keynote | Alessandro Pellegrini
+@keynote Heuristic-driven vs. Model-driven Performance Optimization of Multi-threaded Applications Under a Power Cap | Pierangelo Di Sanzo {Pierangelo Di Sanzo Dblpdexdbhf}
+@session Performance and Energy-Efficiency Evaluation | Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}
+Performance Evaluation of GraphCore IPU-M2000 Accelerator for Text Detection Application | Nupur Sumeet {Nupur Sumeet Dblpcjaxeahc}; Karan Rawat {Karan Rawat Dblpbecxbdjf}; Manoj Nambiar {Manoj Nambiar Dblpccxfhhi}
+Experience and Guidelines for Sorting Algorithm Choices and Their Energy Efficiency | Maximilian Meissner {Maximilian Meissner Dblpdcexgehb}; Supriya Kamthania {Supriya Kamthania Dblpacxhege}; Nishant Rawtani {Nishant Rawtani Dblpcdixffaa}; James Bucek {James Bucek Dblpcbhxhaec}; Klaus-Dieter Lange {Klaus-Dieter Lange Dblpcgxbhcj}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}

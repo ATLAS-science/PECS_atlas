@@ -1,0 +1,8 @@
+# One row per edition of PECS. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2021	1	icpe	April 20, 2021	online (ICPE 2021, Rennes, France)	https://pecs-workshop.github.io/2021/program/
+2	2022	2	icpe	April 9, 2022	online (ICPE 2022, Beijing, China)	https://pecs-workshop.github.io/2022/program/
+3	2023	3	europar	August 28, 2023	Limassol, Cyprus	https://pecs-workshop.github.io/2023/program/
+4	2024	4	hpdc	June 3, 2024	Pisa, Italy	https://pecs-workshop.github.io/2024/program/
+5	2025	5	europar	August 26, 2025	Dresden, Germany	https://pecs-workshop.github.io/2025/program/
+6	2026	6	europar	August 24, 2026	Pisa, Italy	https://pecs-workshop.github.io/2026/program/

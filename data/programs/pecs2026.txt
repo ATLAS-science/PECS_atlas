@@ -1,0 +1,13 @@
+# PECS 2026 (6th PECS), held with EUROPAR 2026
+# source: https://pecs-workshop.github.io/2026/program/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited Energy-Aware Edge-Cloud Vision-Language Inference | Ivona Brandic {Ivona Brandic Dblphbxcbdg}
+FedE-ator: A Reproducible Framework for Studying Energy Consumption in Federated Learning Systems | Mai Huong Do; Millian Poquet {Millian Poquet Dblpbehxgija}; Georges Da Costa {Georges Da Costa Dblpdhxccic}
+On the Suitability of the amd-pstate Driver for Frequency Scaling in Energy-Efficient Scheduling | Sebastian Litzinger {Sebastian Litzinger Dblpcdixfjah}; Christoph Kessler {Christoph Kessler Dblpgcxdjif}; Jörg Keller
+How Accurately Can the Energy Use of Spark Applications Be Estimated Based on Resource Utilisation | Youssef Moawad {Youssef Moawad Dblpddbxigba}; Kathleen West {Kathleen West Dblpdijxeiab}; Vasilis Bountris {Vasilis Bountris Dblpddixiecd}; Philipp Thamm {Philipp Thamm Dblpeahxihih}; Yehia Elkhatib {Yehia Elkhatib Dblpccxbabh}; Lauritz Thamsen {Lauritz Thamsen Dblpfjxbbddh}
+@talk HPC Benchmark Game: Status Update and Language Extensions | Max Lübke {Max Lübke Dblpeafxfefj}; Adrian Nirk; Bettina Schnor {Bettina Schnor Dblpbfxecjf}; Stefan Petri {Stefan Petri Dblpicxbjf}
+WAVE: A Workload-Aware Vessim Extension for HPC Sustainability Simulation | Pedro Carvalho; André Pereira
+Trace-Driven Energy Dispatch for HPC Clusters: Cost-Carbon Trade-offs under Grid Power Constraints | Alessandro Petrella {Alessandro Petrella Dblpbfbxicdc}; Moreno Marzolla {Moreno Marzolla Dblpidxch}; Francesco Mercuri {Francesco Mercuri Dblpbcjxiida}
+Carbon-Aware Caching for tasks graphs at the Edge | Miguel Felipe Silva Vasconcelos {Miguel Felipe Silva Vasconcelos Dblpdcaxdhjh}; Georges Da Costa {Georges Da Costa Dblpdhxccic}; Patricia Stolf {Patricia Stolf Dblpejxdddi}
+GreenPipe: Power Modeling for Containerized DNN Inference on Kubernetes Edge Nodes | Mengxue Wang {Mengxue Wang Dblpcbaxchhf}; Peini Liu {Peini Liu Dblpjixffcf}; Amir Taherkordi {Amir Taherkordi Dblpddxdcab}; Jordi Guitart {Jordi Guitart Dblpibxfbdf}

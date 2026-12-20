@@ -1,0 +1,20 @@
+# All PECS workshops. Each was held together with a bigger conference (host): hpdc = HPDC (ACM International Symposium on High-Performance Parallel and Distributed Computing), europar = Euro-Par (International European Conference on Parallel and Distributed Computing), icpe = ICPE (ACM/SPEC International Conference on Performance Engineering).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2021, dates: "April 20, 2021", place: "online (ICPE 2021, Rennes, France)", web: "https://pecs-workshop.github.io/2021/program/", program: "pecs2021.txt", checked: true, host: icpe}   # 1st PECS
+- {n: 2, year: 2022, dates: "April 9, 2022", place: "online (ICPE 2022, Beijing, China)", web: "https://pecs-workshop.github.io/2022/program/", program: "pecs2022.txt", checked: true, host: icpe}   # 2nd PECS
+- {n: 3, year: 2023, dates: "August 28, 2023", place: "Limassol, Cyprus", web: "https://pecs-workshop.github.io/2023/program/", program: "pecs2023.txt", checked: true, host: europar}   # 3rd PECS
+- {n: 4, year: 2024, dates: "June 3, 2024", place: "Pisa, Italy", web: "https://pecs-workshop.github.io/2024/program/", program: "pecs2024.txt", checked: true, host: hpdc}   # 4th PECS
+- {n: 5, year: 2025, dates: "August 26, 2025", place: "Dresden, Germany", web: "https://pecs-workshop.github.io/2025/program/", program: "pecs2025.txt", checked: true, host: europar}   # 5th PECS
+- {n: 6, year: 2026, dates: "August 24, 2026", place: "Pisa, Italy", web: "https://pecs-workshop.github.io/2026/program/", program: "pecs2026.txt", checked: true, host: europar}   # 6th PECS

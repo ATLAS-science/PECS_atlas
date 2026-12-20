@@ -1,0 +1,39 @@
+# One row per programme item of PECS. Read by tools/import_items.py.
+year	kind	title	people	source
+2021	keynote	Transactions in the Era of Non Volatile Memory and Heterogeneous Memory Architectures	Paolo Romano#	https://pecs-workshop.github.io/2021/program/
+2021	session	Power and Energy Management	Alessandro Pellegrini#	https://pecs-workshop.github.io/2021/program/
+2021	paper	An Experimental Evaluation of Workload Driven DVFS	Ranjan Hebbar#238/5464;Aleksandar Milenkovic#54/1358	dblp:conf/wosp/HebbarM21
+2021	paper	Investigating the Cause and Effect of an AMD Zen Energy Management Anomaly	Christian von Elm#290/4001;Thomas Ilsche#63/9894;Robert Schöne#72/6192;Mario Bielert#177/0153;Markus Schmidl#290/3907	dblp:conf/wosp/ElmISBS21
+2022	session	Keynote	Alessandro Pellegrini#	https://pecs-workshop.github.io/2022/program/
+2022	keynote	Heuristic-driven vs. Model-driven Performance Optimization of Multi-threaded Applications Under a Power Cap	Pierangelo Di Sanzo#34/3175	https://pecs-workshop.github.io/2022/program/
+2022	session	Performance and Energy-Efficiency Evaluation	Romolo Marotta#129/1238	https://pecs-workshop.github.io/2022/program/
+2022	paper	Performance Evaluation of GraphCore IPU-M2000 Accelerator for Text Detection Application	Nupur Sumeet#290/4072;Karan Rawat#142/1395;Manoj Nambiar#22/5778	dblp:conf/wosp/SumeetRN22
+2022	paper	Experience and Guidelines for Sorting Algorithm Choices and Their Energy Efficiency	Maximilian Meissner#324/6471;Supriya Kamthania#02/7464;Nishant Rawtani#238/5500;James Bucek#217/7042;Klaus-Dieter Lange#26/1729;Samuel Kounev#k/SamuelKounev	dblp:conf/wosp/MeissnerKRBLK22
+2023	invited	Boosting the performance and efficiency of software and hardware designs with Cache-aware Roofline Model	Aleksandar Ilic#83/1727	https://pecs-workshop.github.io/2023/program/
+2023	session	Paper session	Romolo Marotta#129/1238	https://pecs-workshop.github.io/2023/program/
+2023	paper	Energy Efficiency Impact of Processing in Memory: A Comprehensive Review of Workloads on the UPMEM Architecture	Yann Falevoz#372/5056;Julien Legriel#08/7915	dblp:conf/europar/FalevozL23
+2023	paper	Online Job Failure Prediction in an HPC System	Francesco Antici#301/6330;Andrea Borghesi#135/5392;Zeynep Kiziltan#54/4901	dblp:conf/europar/AnticiBK23
+2023	paper	Enhancing Supercomputer Performance with Malleable Job Scheduling Strategies	Jonas Posner#159/1583;Fabian Hupfeld#373/6358;Patrick Finnerty#261/2386	dblp:conf/europar/PosnerHF23
+2024	invited	Energy-Efficient Computing across the Software Stack	Biagio Cosenza#07/527	https://pecs-workshop.github.io/2024/program/
+2024	session	Paper Presentation Session	Romolo Marotta#129/1238	https://pecs-workshop.github.io/2024/program/
+2024	paper	Mapping Parallel Matrix Multiplication in GotoBLAS2 to the AMD Versal ACAP for Deep Learning	Jie Lei#61/5501-7;Enrique S. Quintana-Ortí#27/786	dblp:conf/pecs/0007Q24
+2024	paper	Exploring Post Quantum Cryptography with Quantum Key Distribution for Sustainable Mobile Network Architecture Design	Sanzida Hoque#272/7622;Abdullah Aydeger#158/1432;Engin Zeydan#48/6139	dblp:conf/pecs/HoqueAZ24
+2024	paper	Energy efficiency: a Lattice Boltzmann study	Matteo Turisini#303/8238;Giorgio Amati#266/0294;Andrea Acquaviva#85/5704	dblp:conf/pecs/TurisiniAA24
+2025	invited	The CARM Tool: Cache-aware Roofline Model for HPC=CPU+GPU	Leonel Sousa#s/LeonelSousa	https://pecs-workshop.github.io/2025/program/
+2025	paper	Evaluating Energy Efficiency of Genomics Algorithms on Processing-in-Memory Architectures	Meven Mognol#383/3110;Florestan De Moor#223/6796;Erwan Drezen#152/3584;Yann Falevoz#372/5056;Dominique Lavenier#79/1435	dblp:conf/europar/MognolMDFL25
+2025	paper	SYCL for Energy-Efficient Computational Astrophysics: The Case of DPEcho	Salvatore Cielo#251/3015;Alexander Pöppl#173/0520;Ivan Pribec#301/9880	dblp:conf/europar/CieloPP25
+2025	paper	Alumet: A Modular Framework to Standardize the Measurement of Energy Consumption	Guillaume Raffin#367/4902;Denis Trystram#15/6997;Olivier Richard#81/1910	dblp:conf/europar/RaffinTR25
+2025	paper	Mixed Precision over GPU Applied to a Microphysics Model	Marcelo A. Sudo#321/0381;Álvaro Luiz Fazenda#08/2528-1;Roberto Pinto Souto#179/6860	dblp:conf/europar/SudoFS25
+2025	paper	Comparative Analysis of Energy Efficiency in Actor-Based Applications in Distributed Environments	Botond Szirtes#450/5186;Melinda Tóth#65/6214	dblp:conf/europar/SzirtesT25
+2025	paper	HPC Benchmark Game: Comparing Programming Languages Regarding Energy-Efficiency for Applications from the HPC Field	Max Lübke#405/5459;Dorian Stoll#450/4914;Bettina Schnor#15/4295;Stefan Petri#82/195	dblp:conf/europar/LubkeSSP25
+2025	paper	Analysis of the Carbon Footprint of HPC	Abdessalam Benhari#372/7481;Yves Denneulin#38/6122;Frédéric Desprez#d/FredericDesprez;Fanny Dufossé#35/7215;Denis Trystram#15/6997	dblp:conf/europar/BenhariDDDT25
+2025	paper	Quantifying the Energy Consumption and Carbon Emissions of LLM Inference via Simulations	Miray Özcan#413/0135;Philipp Wiesner#237/1045;Philipp Weiß#239/9350;Odej Kao#24/2656	dblp:conf/europar/OzcanWWK25
+2026	invited	Energy-Aware Edge-Cloud Vision-Language Inference	Ivona Brandic#71/2136	https://pecs-workshop.github.io/2026/program/
+2026	paper	FedE-ator: A Reproducible Framework for Studying Energy Consumption in Federated Learning Systems	Mai Huong Do#;Millian Poquet#147/6890;Georges Da Costa#37/2282	https://pecs-workshop.github.io/2026/program/
+2026	paper	On the Suitability of the amd-pstate Driver for Frequency Scaling in Energy-Efficient Scheduling	Sebastian Litzinger#238/5907;Christoph Kessler#62/3985;Jörg Keller#	https://pecs-workshop.github.io/2026/program/
+2026	paper	How Accurately Can the Energy Use of Spark Applications Be Estimated Based on Resource Utilisation	Youssef Moawad#331/8610;Kathleen West#389/4801;Vasilis Bountris#338/8423;Philipp Thamm#407/8787;Yehia Elkhatib#22/1017;Lauritz Thamsen#59/11337	https://pecs-workshop.github.io/2026/program/
+2026	talk	HPC Benchmark Game: Status Update and Language Extensions	Max Lübke#405/5459;Adrian Nirk#;Bettina Schnor#15/4295;Stefan Petri#82/195	https://pecs-workshop.github.io/2026/program/
+2026	paper	WAVE: A Workload-Aware Vessim Extension for HPC Sustainability Simulation	Pedro Carvalho#;André Pereira#	https://pecs-workshop.github.io/2026/program/
+2026	paper	Trace-Driven Energy Dispatch for HPC Clusters: Cost-Carbon Trade-offs under Grid Power Constraints	Alessandro Petrella#151/8232;Moreno Marzolla#83/27;Francesco Mercuri#129/8830	https://pecs-workshop.github.io/2026/program/
+2026	paper	Carbon-Aware Caching for tasks graphs at the Edge	Miguel Felipe Silva Vasconcelos#320/3797;Georges Da Costa#37/2282;Patricia Stolf#49/3338	https://pecs-workshop.github.io/2026/program/
+2026	paper	GreenPipe: Power Modeling for Containerized DNN Inference on Kubernetes Edge Nodes	Mengxue Wang#210/2775;Peini Liu#98/5525;Amir Taherkordi#33/3201;Jordi Guitart#81/5135	https://pecs-workshop.github.io/2026/program/
