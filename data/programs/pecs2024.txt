@@ -1,0 +1,8 @@
+# PECS 2024 (4th PECS), held with HPDC 2024
+# source: https://pecs-workshop.github.io/2024/program/; dblp (conf/pecs) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+@invited Energy-Efficient Computing across the Software Stack | Biagio Cosenza {Biagio Cosenza Dblpahxfch}
+@session Paper Presentation Session | Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}
+Mapping Parallel Matrix Multiplication in GotoBLAS2 to the AMD Versal ACAP for Deep Learning | Jie Lei {Jie Lei Dblpgbxffabyh}; Enrique S. Quintana-Ortí {Enrique S. Quintana-Ortí Dblpchxhig}
+Exploring Post Quantum Cryptography with Quantum Key Distribution for Sustainable Mobile Network Architecture Design | Sanzida Hoque {Sanzida Hoque Dblpchcxhgcc}; Abdullah Aydeger {Abdullah Aydeger Dblpbfixbedc}; Engin Zeydan {Engin Zeydan Dblpeixgbdj}
+Energy efficiency: a Lattice Boltzmann study | Matteo Turisini {Matteo Turisini Dblpdadxicdi}; Giorgio Amati {Giorgio Amati Dblpcggxacje}; Andrea Acquaviva {Andrea Acquaviva Dblpifxfhae}

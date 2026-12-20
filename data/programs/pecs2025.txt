@@ -1,0 +1,13 @@
+# PECS 2025 (5th PECS), held with EUROPAR 2025
+# source: https://pecs-workshop.github.io/2025/program/; dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited The CARM Tool: Cache-aware Roofline Model for HPC=CPU+GPU | Leonel Sousa {Leonel Sousa Dblpsxleonelsousa}
+Evaluating Energy Efficiency of Genomics Algorithms on Processing-in-Memory Architectures | Meven Mognol {Meven Mognol Dblpdidxdbba}; Florestan De Moor {Florestan De Moor Dblpccdxghjg}; Erwan Drezen {Erwan Drezen Dblpbfcxdfie}; Yann Falevoz {Yann Falevoz Dblpdhcxfafg}; Dominique Lavenier {Dominique Lavenier Dblphjxbedf}
+SYCL for Energy-Efficient Computational Astrophysics: The Case of DPEcho | Salvatore Cielo {Salvatore Cielo Dblpcfbxdabf}; Alexander Pöppl {Alexander Pöppl Dblpbhdxafca}; Ivan Pribec {Ivan Pribec Dblpdabxjiia}
+Alumet: A Modular Framework to Standardize the Measurement of Energy Consumption | Guillaume Raffin {Guillaume Raffin Dblpdghxejac}; Denis Trystram {Denis Trystram Dblpbfxgjjh}; Olivier Richard {Olivier Richard Dblpibxbjba}
+Mixed Precision over GPU Applied to a Microphysics Model | Marcelo A. Sudo {Marcelo A. Sudo Dblpdcbxadib}; Álvaro Luiz Fazenda {Álvaro Luiz Fazenda Dblpaixcfciyb}; Roberto Pinto Souto {Roberto Pinto Souto Dblpbhjxgiga}
+Comparative Analysis of Energy Efficiency in Actor-Based Applications in Distributed Environments | Botond Szirtes {Botond Szirtes Dblpefaxfbig}; Melinda Tóth {Melinda Tóth Dblpgfxgcbe}
+HPC Benchmark Game: Comparing Programming Languages Regarding Energy-Efficiency for Applications from the HPC Field | Max Lübke {Max Lübke Dblpeafxfefj}; Dorian Stoll {Dorian Stoll Dblpefaxejbe}; Bettina Schnor {Bettina Schnor Dblpbfxecjf}; Stefan Petri {Stefan Petri Dblpicxbjf}
+Analysis of the Carbon Footprint of HPC | Abdessalam Benhari {Abdessalam Benhari Dblpdhcxheib}; Yves Denneulin {Yves Denneulin Dblpdixgbcc}; Frédéric Desprez {Frédéric Desprez Dblpdxfredericdesprez}; Fanny Dufossé {Fanny Dufossé Dblpdfxhcbf}; Denis Trystram {Denis Trystram Dblpbfxgjjh}
+Quantifying the Energy Consumption and Carbon Emissions of LLM Inference via Simulations | Miray Özcan {Miray Özcan Dblpebdxabdf}; Philipp Wiesner {Philipp Wiesner Dblpcdhxbaef}; Philipp Weiß {Philipp Weiß Dblpcdjxjdfa}; Odej Kao {Odej Kao Dblpcexcgfg}

@@ -1,0 +1,8 @@
+# PECS 2023 (3rd PECS), held with EUROPAR 2023
+# source: https://pecs-workshop.github.io/2023/program/; dblp (conf/europar) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+@invited Boosting the performance and efficiency of software and hardware designs with Cache-aware Roofline Model | Aleksandar Ilic {Aleksandar Ilic Dblpidxbhch}
+@session Paper session | Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}
+Energy Efficiency Impact of Processing in Memory: A Comprehensive Review of Workloads on the UPMEM Architecture | Yann Falevoz {Yann Falevoz Dblpdhcxfafg}; Julien Legriel {Julien Legriel Dblpaixhjbf}
+Online Job Failure Prediction in an HPC System | Francesco Antici {Francesco Antici Dblpdabxgdda}; Andrea Borghesi {Andrea Borghesi Dblpbdfxfdjc}; Zeynep Kiziltan {Zeynep Kiziltan Dblpfexejab}
+Enhancing Supercomputer Performance with Malleable Job Scheduling Strategies | Jonas Posner {Jonas Posner Dblpbfjxbfid}; Fabian Hupfeld {Fabian Hupfeld Dblpdhdxgdfi}; Patrick Finnerty {Patrick Finnerty Dblpcgbxcdig}

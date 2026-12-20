@@ -1,0 +1,7 @@
+# PECS 2021 (1st PECS), held with ICPE 2021
+# source: https://pecs-workshop.github.io/2021/program/; dblp (conf/wosp) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+@keynote Transactions in the Era of Non Volatile Memory and Heterogeneous Memory Architectures | Paolo Romano
+@session Power and Energy Management | Alessandro Pellegrini
+An Experimental Evaluation of Workload Driven DVFS | Ranjan Hebbar {Ranjan Hebbar Dblpcdixfege}; Aleksandar Milenkovic {Aleksandar Milenkovic Dblpfexbdfi}
+Investigating the Cause and Effect of an AMD Zen Energy Management Anomaly | Christian von Elm {Christian von Elm Dblpcjaxeaab}; Thomas Ilsche {Thomas Ilsche Dblpgdxjije}; Robert Schöne {Robert Schöne Dblphcxgbjc}; Mario Bielert {Mario Bielert Dblpbhhxabfd}; Markus Schmidl {Markus Schmidl Dblpcjaxdjah}

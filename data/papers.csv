@@ -1,0 +1,38 @@
+edition,year,kind,title,people,session,programme
+1,2021,keynote,Transactions in the Era of Non Volatile Memory and Heterogeneous Memory Architectures,Paolo Romano,,pecs2021.txt
+1,2021,session,Power and Energy Management,Alessandro Pellegrini,,pecs2021.txt
+1,2021,paper,An Experimental Evaluation of Workload Driven DVFS,Ranjan Hebbar; Aleksandar Milenkovic,Power and Energy Management,pecs2021.txt
+1,2021,paper,Investigating the Cause and Effect of an AMD Zen Energy Management Anomaly,Christian von Elm; Thomas Ilsche; Robert Schöne; Mario Bielert; Markus Schmidl,Power and Energy Management,pecs2021.txt
+2,2022,session,Keynote,Alessandro Pellegrini,,pecs2022.txt
+2,2022,keynote,Heuristic-driven vs. Model-driven Performance Optimization of Multi-threaded Applications Under a Power Cap,Pierangelo Di Sanzo,Keynote,pecs2022.txt
+2,2022,session,Performance and Energy-Efficiency Evaluation,Romolo Marotta,,pecs2022.txt
+2,2022,paper,Performance Evaluation of GraphCore IPU-M2000 Accelerator for Text Detection Application,Nupur Sumeet; Karan Rawat; Manoj Nambiar,Performance and Energy-Efficiency Evaluation,pecs2022.txt
+2,2022,paper,Experience and Guidelines for Sorting Algorithm Choices and Their Energy Efficiency,Maximilian Meissner; Supriya Kamthania; Nishant Rawtani; James Bucek; Klaus-Dieter Lange; Samuel Kounev,Performance and Energy-Efficiency Evaluation,pecs2022.txt
+3,2023,invited,Boosting the performance and efficiency of software and hardware designs with Cache-aware Roofline Model,Aleksandar Ilic,,pecs2023.txt
+3,2023,session,Paper session,Romolo Marotta,,pecs2023.txt
+3,2023,paper,Energy Efficiency Impact of Processing in Memory: A Comprehensive Review of Workloads on the UPMEM Architecture,Yann Falevoz; Julien Legriel,Paper session,pecs2023.txt
+3,2023,paper,Online Job Failure Prediction in an HPC System,Francesco Antici; Andrea Borghesi; Zeynep Kiziltan,Paper session,pecs2023.txt
+3,2023,paper,Enhancing Supercomputer Performance with Malleable Job Scheduling Strategies,Jonas Posner; Fabian Hupfeld; Patrick Finnerty,Paper session,pecs2023.txt
+4,2024,invited,Energy-Efficient Computing across the Software Stack,Biagio Cosenza,,pecs2024.txt
+4,2024,session,Paper Presentation Session,Romolo Marotta,,pecs2024.txt
+4,2024,paper,Mapping Parallel Matrix Multiplication in GotoBLAS2 to the AMD Versal ACAP for Deep Learning,Jie Lei; Enrique S. Quintana-Ortí,Paper Presentation Session,pecs2024.txt
+4,2024,paper,Exploring Post Quantum Cryptography with Quantum Key Distribution for Sustainable Mobile Network Architecture Design,Sanzida Hoque; Abdullah Aydeger; Engin Zeydan,Paper Presentation Session,pecs2024.txt
+4,2024,paper,Energy efficiency: a Lattice Boltzmann study,Matteo Turisini; Giorgio Amati; Andrea Acquaviva,Paper Presentation Session,pecs2024.txt
+5,2025,invited,The CARM Tool: Cache-aware Roofline Model for HPC=CPU+GPU,Leonel Sousa,,pecs2025.txt
+5,2025,paper,Evaluating Energy Efficiency of Genomics Algorithms on Processing-in-Memory Architectures,Meven Mognol; Florestan De Moor; Erwan Drezen; Yann Falevoz; Dominique Lavenier,,pecs2025.txt
+5,2025,paper,SYCL for Energy-Efficient Computational Astrophysics: The Case of DPEcho,Salvatore Cielo; Alexander Pöppl; Ivan Pribec,,pecs2025.txt
+5,2025,paper,Alumet: A Modular Framework to Standardize the Measurement of Energy Consumption,Guillaume Raffin; Denis Trystram; Olivier Richard,,pecs2025.txt
+5,2025,paper,Mixed Precision over GPU Applied to a Microphysics Model,Marcelo A. Sudo; Álvaro Luiz Fazenda; Roberto Pinto Souto,,pecs2025.txt
+5,2025,paper,Comparative Analysis of Energy Efficiency in Actor-Based Applications in Distributed Environments,Botond Szirtes; Melinda Tóth,,pecs2025.txt
+5,2025,paper,HPC Benchmark Game: Comparing Programming Languages Regarding Energy-Efficiency for Applications from the HPC Field,Max Lübke; Dorian Stoll; Bettina Schnor; Stefan Petri,,pecs2025.txt
+5,2025,paper,Analysis of the Carbon Footprint of HPC,Abdessalam Benhari; Yves Denneulin; Frédéric Desprez; Fanny Dufossé; Denis Trystram,,pecs2025.txt
+5,2025,paper,Quantifying the Energy Consumption and Carbon Emissions of LLM Inference via Simulations,Miray Özcan; Philipp Wiesner; Philipp Weiß; Odej Kao,,pecs2025.txt
+6,2026,invited,Energy-Aware Edge-Cloud Vision-Language Inference,Ivona Brandic,,pecs2026.txt
+6,2026,paper,FedE-ator: A Reproducible Framework for Studying Energy Consumption in Federated Learning Systems,Mai Huong Do; Millian Poquet; Georges Da Costa,,pecs2026.txt
+6,2026,paper,On the Suitability of the amd-pstate Driver for Frequency Scaling in Energy-Efficient Scheduling,Sebastian Litzinger; Christoph Kessler; Jörg Keller,,pecs2026.txt
+6,2026,paper,How Accurately Can the Energy Use of Spark Applications Be Estimated Based on Resource Utilisation,Youssef Moawad; Kathleen West; Vasilis Bountris; Philipp Thamm; Yehia Elkhatib; Lauritz Thamsen,,pecs2026.txt
+6,2026,talk,HPC Benchmark Game: Status Update and Language Extensions,Max Lübke; Adrian Nirk; Bettina Schnor; Stefan Petri,,pecs2026.txt
+6,2026,paper,WAVE: A Workload-Aware Vessim Extension for HPC Sustainability Simulation,Pedro Carvalho; André Pereira,,pecs2026.txt
+6,2026,paper,Trace-Driven Energy Dispatch for HPC Clusters: Cost-Carbon Trade-offs under Grid Power Constraints,Alessandro Petrella; Moreno Marzolla; Francesco Mercuri,,pecs2026.txt
+6,2026,paper,Carbon-Aware Caching for tasks graphs at the Edge,Miguel Felipe Silva Vasconcelos; Georges Da Costa; Patricia Stolf,,pecs2026.txt
+6,2026,paper,GreenPipe: Power Modeling for Containerized DNN Inference on Kubernetes Edge Nodes,Mengxue Wang; Peini Liu; Amir Taherkordi; Jordi Guitart,,pecs2026.txt
