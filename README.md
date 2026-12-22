@@ -1,6 +1,6 @@
 # PECS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/PECS_atlas/**
+**Open the atlas: https://atlas-science.github.io/PECS_atlas/**
 
 A map of the people of **PECS, the International Workshop on Performance and Energy Efficiency in Concurrent and Distributed Systems**: a workshop on making parallel and distributed programs fast and, at the same time, saving energy.
 

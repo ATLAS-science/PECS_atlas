@@ -3,8 +3,8 @@ id: pecs
 short: "PECS"
 name: "International Workshop on Performance and Energy Efficiency in Concurrent and Distributed Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/PECS_atlas
-site: https://zebozebo702.github.io/PECS_atlas/
+repo: https://github.com/ATLAS-science/PECS_atlas
+site: https://atlas-science.github.io/PECS_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at PECS, the International Workshop on Performance and Energy Efficiency in Concurrent and Distributed Systems:
   a workshop on making parallel and distributed programs fast and, at the same time, saving energy. It began in 2021 with ICPE (also 2022, both online), met with Euro-Par in 2023, with HPDC in 2024 (Pisa), and again with Euro-Par in 2025 and 2026. Its first name (2021) was Workshop on Performance and Energy-efficiency of Concurrent Systems.
